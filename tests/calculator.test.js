@@ -21,3 +21,6 @@ describe("calculator", () => {
     expect(() => divide(10, 0)).toThrow("Cannot divide by zero");
   });
 });
+test("calculates the average of two numbers", () => {
+  expect(average(4, 6)).toBe(7);
+});
